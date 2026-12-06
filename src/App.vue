@@ -27,7 +27,7 @@ const projects = [
     name: 'ARGIS Corporate Website',
     description:
       'A responsive corporate website for an IT solutions company, featuring company information, services, values, and contact sections.',
-    image: '/images/ARGIS Corporate Website Showcase.png',
+    image: '/images/ARGIS%20Corporate%20Website%20Showcase.png',
     tags: ['HTML', 'Bootstrap', 'JavaScript'],
     liveUrl: 'https://ratanakraksmey-theng.github.io/University_Assignment/',
     githubUrl: '',
