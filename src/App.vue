@@ -17,6 +17,7 @@ import {
 import TechStackMarquee from './components/TechStackMarquee.vue'
 
 const menuOpen = ref(false)
+const BASE_URL = import.meta.env.BASE_URL
 
 const closeMenu = () => {
   menuOpen.value = false
@@ -26,8 +27,8 @@ const projects = [
   {
     name: 'ARGIS Corporate Website',
     description:
-      'A responsive corporate website for an IT solutions company, featuring company information, services, values, and contact sections.',
-    image: '/images/ARGIS%20Corporate%20Website%20Showcase.png',
+      'A responsive corporate website for an IT solutions company, featuring company information, services, values, and contact information.',
+    image: `${BASE_URL}images/ARGIS Corporate Website Showcase.png`,
     tags: ['HTML', 'Bootstrap', 'JavaScript'],
     liveUrl: 'https://ratanakraksmey-theng.github.io/University_Assignment/',
     githubUrl: '',
@@ -37,7 +38,7 @@ const projects = [
     description:
       'A personal finance dashboard for tracking income, expenses, balances, and reports.',
     image: '',
-    tags: ['Vue', 'Node.js','Express', 'MySQL'],
+    tags: ['Vue', 'Node.js', 'Express', 'MySQL'],
     status: 'In Progress',
     liveUrl: '',
     githubUrl: '',
@@ -45,14 +46,9 @@ const projects = [
   {
     name: 'Gemi_AI',
     description:
-      'An AI-powered Telegram assistant integrated with Google Gemini API, built with Python and FastAPI to support programming, learning, and productivity.',
-    image: '/images/photo_2026-12-06_16-01-06.jpg',
-    tags: [
-      'Python',
-      'FastAPI',
-      'Google Gemini API',
-      'Telegram Bot API',
-    ],
+      'An AI-powered Telegram assistant integrated with Google Gemini API, built with Python and FastAPI.',
+    image: `${BASE_URL}images/photo_2026-12-06_16-01-06.jpg`,
+    tags: ['Python', 'FastAPI', 'Google Gemini API', 'Telegram Bot API'],
     liveUrl: 'https://t.me/SmeyLegend_bot',
     githubUrl: '',
   },
@@ -157,10 +153,10 @@ const projects = [
 
       <div class="hero-photo-wrap">
         <img
-          class="hero-photo"
-          src="/images/307912617.jpg"
-          alt="Portrait of Theng Ratanakraksmey"
-        />
+  class="hero-photo"
+  :src="`${BASE_URL}images/307912617.jpg`"
+  alt="Portrait of Theng Ratanakraksmey"
+/>
 
         <div class="photo-caption">
           <span class="status-dot"></span>

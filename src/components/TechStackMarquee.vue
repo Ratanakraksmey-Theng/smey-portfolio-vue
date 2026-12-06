@@ -5,18 +5,18 @@ const technologies = [
   { name: 'CSS3', icon: 'devicon-css3-plain colored' },
   { name: 'Bootstrap', icon: 'devicon-bootstrap-plain colored' },
   { name: 'JavaScript', icon: 'devicon-javascript-plain colored' },
-  { name: 'Vue.js', image: '/icons/vuejs.svg' },
+  { name: 'Vue.js', image: `${import.meta.env.BASE_URL}icons/vuejs.svg` },
 
   // Backend
-  { name: 'Python', image: '/icons/python.svg' },
-  { name: 'Node.js', image: '/icons/nodejs.svg' },
+  { name: 'Python', image: `${import.meta.env.BASE_URL}icons/python.svg` },
+  { name: 'Node.js', image: `${import.meta.env.BASE_URL}icons/nodejs.svg` },
   { name: 'Express', icon: 'devicon-express-original colored' },
   { name: 'Django', icon: 'devicon-django-plain colored' },
   { name: 'FastAPI', icon: 'devicon-fastapi-plain colored' },
 
   // Database
   { name: 'PostgreSQL', icon: 'devicon-postgresql-plain colored' },
-  { name: 'MySQL', image: '/icons/mysql.svg' },
+  { name: 'MySQL', image: `${import.meta.env.BASE_URL}icons/mysql.svg` },
 
   // Tools
   { name: 'Git', icon: 'devicon-git-plain colored' },
