@@ -25,6 +25,7 @@ const technologies = [
 ]
 
 const loopedTechnologies = [...technologies, ...technologies]
+const baseUrl = import.meta.env.BASE_URL
 </script>
 
 <template>
