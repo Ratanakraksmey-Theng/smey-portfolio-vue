@@ -15,6 +15,7 @@ import {
 } from 'lucide-vue-next'
 
 import TechStackMarquee from './components/TechStackMarquee.vue'
+import Snow from './components/snow.vue'
 
 const menuOpen = ref(false)
 const BASE_URL = import.meta.env.BASE_URL
@@ -57,6 +58,7 @@ const projects = [
 
 <template>
   <!-- HEADER -->
+  <Snow />
   <header class="site-header">
     <a class="brand" href="#home" @click="closeMenu">
       SMEY<span>.</span>
@@ -151,13 +153,15 @@ const projects = [
       </div>
 
       <div class="hero-photo-wrap">
-        <img
-  class="hero-photo"
-  :src="`${BASE_URL}images/307912617.jpg`"
-  alt="Portrait of Theng Ratanakraksmey"
-/>
+  <img
+    class="hero-photo"
+    :src="`${BASE_URL}images/307912617.jpg`"
+    alt="Portrait of Theng Ratanakraksmey"
+  />
 
-        <div class="photo-caption">
+  <div class="santa-hat">🎅</div>
+
+  <div class="photo-caption">
           <span class="status-dot"></span>
           IT Student · Integration Developer
         </div>
@@ -352,5 +356,6 @@ const projects = [
 
   <a href="#home">Back to top ↑</a>
 </footer>
+<RouterView />
 
 </template>

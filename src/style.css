@@ -234,6 +234,16 @@ button {
   position: relative;
 }
 
+.santa-hat {
+  position: absolute;
+  top: 35px;
+  right: 90px;
+  font-size: 65px;
+  transform: rotate(-20deg);
+  z-index: 5;
+  pointer-events: none;
+}
+
 .hero-photo {
   display: block;
   width: 100%;
