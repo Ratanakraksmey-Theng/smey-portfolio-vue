@@ -159,7 +159,13 @@ const projects = [
     alt="Portrait of Theng Ratanakraksmey"
   />
 
-  <div class="santa-hat">🎅</div>
+  
+<div class="santa-hat">
+  <div class="hat-cone"></div>
+  <div class="hat-brim"></div>
+  <div class="hat-pom"></div>
+</div>
+
 
   <div class="photo-caption">
           <span class="status-dot"></span>

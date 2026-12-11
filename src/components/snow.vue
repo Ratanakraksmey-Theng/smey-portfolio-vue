@@ -1,34 +1,23 @@
 
 <script setup>
-import { onMounted, onUnmounted, ref } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 
 const snowflakes = ref([])
-let interval
-
-const createSnowflake = () => {
-  snowflakes.value.push({
-    id: Math.random(),
-    left: Math.random() * 100,
-    size: Math.random() * 8 + 4,
-    duration: Math.random() * 8 + 5,
-    opacity: Math.random() * 0.6 + 0.3,
-  })
-
-  if (snowflakes.value.length > 80) {
-    snowflakes.value.shift()
-  }
-}
 
 onMounted(() => {
-  for (let i = 0; i < 30; i++) {
-    createSnowflake()
-  }
+  snowflakes.value = Array.from({ length: 70 }, (_, i) => {
+    const duration = Math.random() * 7 + 7
 
-  interval = setInterval(createSnowflake, 350)
-})
-
-onUnmounted(() => {
-  clearInterval(interval)
+    return {
+      id: i,
+      left: Math.random() * 100,
+      size: Math.random() * 10 + 8,
+      duration,
+      delay: -(Math.random() * duration),
+      drift: `${Math.random() * 120 - 60}px`,
+      opacity: Math.random() * 0.35 + 0.65,
+    }
+  })
 })
 </script>
 
@@ -42,7 +31,9 @@ onUnmounted(() => {
         left: `${snow.left}%`,
         fontSize: `${snow.size}px`,
         animationDuration: `${snow.duration}s`,
-        opacity: snow.opacity
+        animationDelay: `${snow.delay}s`,
+        '--drift': snow.drift,
+        opacity: snow.opacity,
       }"
     >
       ❄
@@ -54,8 +45,6 @@ onUnmounted(() => {
 .snow-container {
   position: fixed;
   inset: 0;
-  width: 100%;
-  height: 100%;
   overflow: hidden;
   pointer-events: none;
   z-index: 9999;
@@ -63,19 +52,34 @@ onUnmounted(() => {
 
 .snowflake {
   position: absolute;
-  top: -20px;
-  color: #b9dfff;
-  animation: snowfall linear forwards;
+  top: -30px;
+  color: #9dccf5;
+  text-shadow: 0 0 5px rgba(130, 190, 255, 0.5);
   user-select: none;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
 }
 
 @keyframes snowfall {
   0% {
-    transform: translateY(-20px) rotate(0deg);
+    transform: translate3d(0, -30px, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate3d(var(--drift), 50vh, 0) rotate(180deg);
   }
 
   100% {
-    transform: translateY(110vh) rotate(360deg);
+    transform: translate3d(0, 110vh, 0) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake {
+    animation: none;
+    display: none;
   }
 }
 </style>
