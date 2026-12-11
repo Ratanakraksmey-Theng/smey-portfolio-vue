@@ -159,7 +159,7 @@ const projects = [
 
         <div class="photo-caption">
           <span class="status-dot"></span>
-          IT Student · Developer
+          IT Student · IntegrationDeveloper
         </div>
       </div>
     </section>
