@@ -160,11 +160,33 @@ const projects = [
   />
 
   
-<div class="santa-hat">
-  <div class="hat-cone"></div>
-  <div class="hat-brim"></div>
-  <div class="hat-pom"></div>
-</div>
+
+<svg class="santa-hat" viewBox="0 0 150 115">
+  <!-- Red curved hat -->
+  <path
+    d="M18 83
+       C35 53 51 17 88 8
+       C102 5 108 13 101 26
+       C91 43 111 61 126 76
+       L18 83Z"
+    fill="#D7192D"
+  />
+
+  <!-- White fluffy brim -->
+  <path
+    d="M12 80
+       C38 69 93 64 132 77
+       C145 82 137 99 121 99
+       C83 91 43 101 17 96
+       C5 94 3 85 12 80Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Pom pom -->
+  <circle cx="101" cy="12" r="12" fill="white"/>
+  <circle cx="101" cy="12" r="8" fill="#F8F8F8"/>
+</svg>
+
 
 
   <div class="photo-caption">
