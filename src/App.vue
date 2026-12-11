@@ -96,7 +96,7 @@ const projects = [
     <!-- HERO -->
     <section id="home" class="hero page-width">
       <div class="hero-copy">
-        <span class="eyebrow">DEVELOPER</span>
+        <span class="eyebrow">INTEGRATION DEVELOPER</span>
 
         <h1>
           Hi, I'm Theng<br />
@@ -104,8 +104,8 @@ const projects = [
         </h1>
 
         <p class="hero-description">
-          I build practical web applications and user-friendly digital
-          experiences.
+           I connect devices, APIs, and business systems into reliable,
+            easy-to-use solutions.
         </p>
 
         <div class="hero-actions">
@@ -280,17 +280,17 @@ const projects = [
           <span class="eyebrow">A LITTLE ABOUT ME</span>
 
           <h2 class="section-title">
-            Building useful things<br />
-            with technology.
+            Connecting devices<br />
+            and systems.
           </h2>
         </div>
 
         <div class="about-copy">
           <p>
-            I'm a Computer Technology student at Cambodian Mekong University
-            (CMU), interested in web development, system design, and IT
-            project management. I enjoy building practical applications
-            that solve real-world problems and improve everyday work.
+             I'm a Computer Technology student at Cambodian Mekong University
+            (CMU) with a focus on system integration, web development, and
+            backend design. I enjoy connecting devices, APIs, and software into
+            one reliable workflow that solves real-world problems.
           </p>
 
           <div class="about-facts">
