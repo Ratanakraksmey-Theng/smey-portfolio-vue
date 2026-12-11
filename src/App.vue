@@ -83,7 +83,7 @@ const projects = [
     </nav>
 
     <a
-      :href="`${baseUrl}images/CV_Theng%20Ratanakraksmey.pdf`"
+      :href="`${BASE_URL}images/CV_Theng%20Ratanakraksmey.pdf`"
       target="_blank"
       rel="noopener noreferrer"
     >
