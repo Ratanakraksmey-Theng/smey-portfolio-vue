@@ -1143,12 +1143,12 @@ img.tech-logo {
   max-height: 100%;
 }
 
-/* Keep the Santa hat sitting naturally on the hair in mobile view */
+/* Position the Santa hat directly over the hair on narrow screens */
 @media (max-width: 640px) {
-  .santa-hat {
-    width: 78px;
-    top: 14px;
-    right: 38%;
-    transform: rotate(-22deg);
+  .hero-photo-wrap .santa-hat {
+    width: 72px;
+    top: 28px;
+    right: 42%;
+    transform: rotate(-10deg);
   }
 }
