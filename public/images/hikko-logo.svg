@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="HIKKO logo">
+<defs>
+ <linearGradient id="blue" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1746ed"/><stop offset=".52" stop-color="#00d6e7"/><stop offset="1" stop-color="#0875ff"/></linearGradient>
+</defs>
+<g fill="url(#blue)">
+ <path d="M62 98 172 35 172 174 62 238Z"/>
+ <path d="M62 252 172 190 172 330 62 393Z"/>
+ <path d="M205 35 315 0 315 145 205 207Z"/>
+ <path d="M205 230 315 168 315 307 205 370Z"/>
+ <path d="M62 238 315 145 315 190 62 330Z"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="230" font-weight="900" letter-spacing="-10">
+ <text x="365" y="280">HIKK</text>
+</g>
+<path d="M1038 82h80a75 75 0 0 1 75 75v80a75 75 0 0 1-75 75h-80a75 75 0 0 1-75-75v-80a75 75 0 0 1 75-75Zm7 48a22 22 0 0 0-22 22v90a22 22 0 0 0 22 22h66a22 22 0 0 0 22-22v-90a22 22 0 0 0-22-22Z" fill="url(#blue)" fill-rule="evenodd"/>
+</svg>
