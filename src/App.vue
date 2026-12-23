@@ -40,7 +40,6 @@ const projects = [
       'A personal finance dashboard for tracking income, expenses, balances, and reports.',
     image: '',
     tags: ['Vue', 'Node.js', 'Express', 'MySQL'],
-    status: 'Completed · Live',
     liveUrl: 'https://daily-finance-nine.vercel.app/login',
     githubUrl: '',
   },
@@ -48,7 +47,7 @@ const projects = [
     name: 'HIKKO Inventory + POS',
     description:
       'An inventory and point-of-sale system for managing products, tracking stock, processing sales, and handling payments and receipts.',
-    image: `${'${BASE_URL}'}images/hikko-logo.svg`,
+    image: `${BASE_URL}images/hikko-logo.svg`,
     logo: true,
     tags: ['Vue', 'Node.js', 'Express', 'SQL Server'],
     status: 'In Progress',
