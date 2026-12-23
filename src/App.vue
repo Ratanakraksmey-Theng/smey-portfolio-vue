@@ -40,8 +40,8 @@ const projects = [
       'A personal finance dashboard for tracking income, expenses, balances, and reports.',
     image: '',
     tags: ['Vue', 'Node.js', 'Express', 'MySQL'],
-    status: 'In Progress',
-    liveUrl: '',
+    status: 'Completed · Live',
+    liveUrl: 'https://daily-finance-nine.vercel.app/login',
     githubUrl: '',
   },
   {
@@ -238,7 +238,7 @@ const projects = [
 
     <span class="placeholder-status">
       <span class="status-dot"></span>
-      In Development
+      {{ project.status }}
     </span>
   </div>
 </div>
