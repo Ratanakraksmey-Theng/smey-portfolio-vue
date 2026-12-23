@@ -45,6 +45,17 @@ const projects = [
     githubUrl: '',
   },
   {
+    name: 'HIKKO Inventory + POS',
+    description:
+      'An inventory and point-of-sale system for managing products, tracking stock, processing sales, and handling payments and receipts.',
+    image: `${'${BASE_URL}'}images/hikko-logo.svg`,
+    logo: true,
+    tags: ['Vue', 'Node.js', 'Express', 'SQL Server'],
+    status: 'In Progress',
+    liveUrl: '',
+    githubUrl: '',
+  },
+  {
     name: 'Gemi_AI',
     description:
       'An AI-powered Telegram assistant integrated with Google Gemini API, built with Python and FastAPI.',
@@ -219,7 +230,7 @@ const projects = [
           class="project-card"
         >
           
-<div class="project-image">
+<div :class="['project-image', { 'project-image-logo': project.logo }]">
   <img
     v-if="project.image"
     :src="project.image"
