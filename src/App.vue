@@ -49,7 +49,7 @@ const projects = [
       'An inventory and point-of-sale system for managing products, tracking stock, processing sales, and handling payments and receipts.',
     image: `${BASE_URL}images/hikko-logo.svg`,
     logo: true,
-    tags: ['Vue', 'Node.js', 'Express', 'SQL Server'],
+    tags: ['Vue', 'Python', 'Django'],
     status: 'In Progress',
     liveUrl: '',
     githubUrl: '',
