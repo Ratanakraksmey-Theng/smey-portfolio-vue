@@ -45,6 +45,7 @@ const projects = [
   },
   {
     name: 'HIKKO Inventory + POS',
+    type: 'FREELANCE',
     description:
       'An inventory and point-of-sale system for managing products, tracking stock, processing sales, and handling payments and receipts.',
     image: `${BASE_URL}images/hikko-logo.svg`,
@@ -256,7 +257,7 @@ const projects = [
 
           <div class="project-content">
             <div class="project-index">
-              0{{ index + 1 }} / PROJECT
+              0{{ index + 1 }} / {{ project.type || 'PROJECT' }}
             </div>
 
             <h3>{{ project.name }}</h3>
