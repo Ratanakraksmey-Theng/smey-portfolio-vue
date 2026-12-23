@@ -1143,12 +1143,12 @@ img.tech-logo {
   max-height: 100%;
 }
 
-/* Keep the Santa hat aligned with the portrait on small screens */
+/* Keep the Santa hat sitting naturally on the hair in mobile view */
 @media (max-width: 640px) {
   .santa-hat {
-    width: 86px;
-    top: 8px;
-    right: 34%;
-    transform: rotate(-16deg);
+    width: 78px;
+    top: 14px;
+    right: 38%;
+    transform: rotate(-22deg);
   }
 }
